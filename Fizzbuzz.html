@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./style/index.css" >
+    <title>Fizzbuzz | Game</title>
+</head>
+<body>
+    <!-- Conteneur -->
+    <div class="container">
+        <!-- En tete du jeu -->
+        <header>
+            <div class="title"><h2>FIZZBUZZ</h2></div>
+            <div class="sub-title"><p>Le jeu des multiples</p></div>
+        </header>
+        <!-- Regles du jeu -->
+        <div class="rules">
+            <div class="rule fizz">
+                <span class="label">FIZZ</span>
+                <span class="infos">Multiple de 5</span>
+            </div>
+            <div class="rule buzz">
+                <span class="label">BUZZ</span>
+                <span class="infos">Multiple de 10</span>
+            </div>
+            <div class="rule fizzbuzz">
+                 <span class="label">FIZZBUZZ</span>
+                <span class="infos">Multiple de 15</span>
+            </div>
+        </div>
+        <!-- Zone de Texte -->
+         <div class="zn-text">
+            <input type="number"  id="zntext" placeholder="Entrer un nombre.....">
+            <button  id="verify">GO</button>
+         </div>
+        <!-- Zone de Resultat -->
+       <div class="resultat" id="resultat">
+                <span class="placeholder-text">↑ Entrez un nombre et appuyez sur GO</span>
+        </div>
+    </div>
+    <script src="./config.Js"></script>
+</body>
+</html>
